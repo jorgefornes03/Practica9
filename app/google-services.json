@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "989515006908",
+    "project_id": "practica-f7255",
+    "storage_bucket": "practica-f7255.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:989515006908:android:04339c51e190071d07a1b9",
+        "android_client_info": {
+          "package_name": "mx.edu.itesca.practica9"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZ2zsm4KlRVRMdzV24-xOjTS9z6nDd_XI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
